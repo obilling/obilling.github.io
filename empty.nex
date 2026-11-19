@@ -1,5 +1,7 @@
 #NEXUS
 
+[note that the ancestral states (root states) are set to zero by default below under ANCSTATES]
+
 begin data;
 	dimensions ntax=5 nchar=15;
 	format transpose;
